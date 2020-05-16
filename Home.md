@@ -1,9 +1,7 @@
 # Welcome to the Retro Computers Design wiki!
 
-## Here are some topics I still need to work on
-
-* Introduction
-  * Why did I write it?
+* [Introduction](Introduction)
+  * Why Did I Write This Document?
   * What do I mean by "retro"?
   * Why to build a retro computer?
   * Design choices, including the "design philosophy"
